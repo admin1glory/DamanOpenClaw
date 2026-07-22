@@ -1,0 +1,6 @@
+*.md
+LICENSE
+.git
+.gitignore
+deploy.sh
+node_modules
