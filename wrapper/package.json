@@ -12,6 +12,6 @@
   "dependencies": {
     "express": "^5.1.0",
     "http-proxy": "^1.18.1",
-    "tar": "^7.5.4"
+    "tar": "^8.1.0"
   }
 }
